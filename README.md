@@ -70,8 +70,7 @@ java -jar keygen.jar
 	
 **4.2. Use BhurpSuith**
 ```
-java --illegal-access=permit -Dfile.encoding=utf-8 -javaagent:"C:\Users\xyz\AppData\Local\Programs\BurpSuitePro\keygen.jar" 
--noverify -jar "C:\Users\xyz\AppData\Local\Programs\BurpSuitePro\burpsuite_pro.jar"
+"C:\Users\\AppData\Local\Programs\BurpSuitePro\jre\bin\java.exe" "--add-opens=java.desktop/javax.swing=ALL-UNNAMED" "--add-opens=java.base/java.lang=ALL-UNNAMED" "-javaagent:C:/Users//AppData/Local/Programs/BurpSuitePro/keygen.jar" "-noverify" "-jar" "C:\Users\\AppData\Local\Programs\BurpSuitePro\burpsuite.jar" 
 ```
 - *COMMAND NOT WORKING? Bcz you forget to correct path in command. Example: 'Users\xyz\AppData'*
 
